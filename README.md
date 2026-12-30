@@ -43,11 +43,20 @@ These thresholds belong to this workflow. They measure available resolution, not
 
 </details>
 
+## CameraRoll-LR · A review queue for Apple Photos
+
+The photo I want to keep from a burst isn't always the sharpest one. I built a review queue that tells me *why* a frame was flagged and leaves the final choice to me.
+
+1. **Group** — Swift and Apple Vision extract scene and face-quality signals. Python compares capture times, color and a 12 × 8 brightness grid to group similar frames.
+2. **Review** — Separate albums collect near-duplicates and single shots with potential issues. Each suggestion has a reason, such as clipped highlights or a stronger frame in the same burst.
+3. **Edit** — Selected frames get editable Lightroom settings in XMP sidecars. The Apple Photos workflow checks for existing edits and verifies that Live Photos still have a readable motion component after writeback.
+
+I demo this with three synthetic records: one alternate, one keeper and one frame flagged for review. Only the keeper gets a new color treatment.
+
 ## Other work
 
 - **Muse video** — I'm experimenting with a local reverse proxy for submitting video jobs and retrieving the results.
-- **CameraRoll-LR** — A Swift and Python workflow that compares burst photos with Apple Vision, explains each rating and writes editable Lightroom settings to XMP files.
 - **VPS operations** — I sell VPS services and test how new requests behave when a primary route times out. In one isolated drill, the first timeout moved new downloads to the backup. Three consecutive failures changed the preferred route. All ten downloads completed.
-- **Scheduled delivery** — I maintain a Python workflow that generates one message for two recipients. [Scheduling change](https://github.com/carloshuangspec/wechat-ldr-daily-push/pull/5) · [Regression test fix](https://github.com/carloshuangspec/wechat-ldr-daily-push/commit/308a4267f4adca4da03c487c2e5a3ce5b81c0566)
+- **Scheduled delivery** — I maintain a Python workflow with tests for date boundaries, duplicate sends and partial delivery failures. I reproduced a regression across three commits and verified all 14 paired-delivery tests after the fix.
 
 I'm looking for a team where I can sit with creators, watch where they get stuck and ship a fix they can try the same day.
