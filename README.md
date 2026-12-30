@@ -1,6 +1,15 @@
 # Carlos
 
-I build tools for people who generate images in batches and still want to make the final creative decisions themselves. I'm looking for an **AI product engineering internship**.
+**[打开交互作品集 · View my portfolio ↗](https://carloshuangspec.github.io/)**  
+[微信推送](https://carloshuangspec.github.io/#delivery) · [连拍选片](https://carloshuangspec.github.io/#burst) · [原图检查](https://carloshuangspec.github.io/#source) · [VPS 演练](https://carloshuangspec.github.io/#routes)
+
+I build AI tools for everyday work, from a daily message shared across time zones to a photo review queue. I'm looking for an **AI product engineering internship**.
+
+## WeChat Daily · Two triggers, one message
+
+A scheduled job and an external trigger can both start the same day's delivery. I use a Git tag keyed to the Shanghai date to decide which run can proceed. The winner generates one message and submits it separately to two recipients.
+
+What if only the first request succeeds? Retrying the entire batch could send a duplicate. The workflow records the partial result and stops for review. [Try the three delivery scenarios](https://carloshuangspec.github.io/#delivery) in a browser without sending any messages.
 
 ## ATELIER · A local workspace for AI portraits
 
@@ -57,6 +66,5 @@ I demo this with three synthetic records: one alternate, one keeper and one fram
 
 - **Muse video** — I'm experimenting with a local reverse proxy for submitting video jobs and retrieving the results.
 - **VPS operations** — I sell VPS services and test how new requests behave when a primary route times out. In one isolated drill, the first timeout moved new downloads to the backup. Three consecutive failures changed the preferred route. All ten downloads completed.
-- **Scheduled delivery** — I maintain a Python workflow with tests for date boundaries, duplicate sends and partial delivery failures. I reproduced a regression across three commits and verified all 14 paired-delivery tests after the fix.
 
 I'm looking for a team where I can sit with creators, watch where they get stuck and ship a fix they can try the same day.
