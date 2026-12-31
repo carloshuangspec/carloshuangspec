@@ -1,17 +1,19 @@
 # Carlos
 
-I build tools for creators and test what happens when automation fails. I'm looking for an **AI product engineering internship**.
+I build tools for photographers and video editors.
 
-**[打开交互作品集 · View my portfolio ↗](https://carloshuangspec.github.io/)**
+### [Framepick · 连拍选片](https://carloshuangspec.github.io/#burst)
+
+Drop in a burst, compare sharpness and exposure, and find similar frames. Pick the keepers and export Lightroom ratings or a ZIP of the originals. The whole workflow runs locally, even offline.
+
+**[打开应用 · Open app](https://carloshuangspec.github.io/)** · [离线版 · Download](https://github.com/carloshuangspec/carloshuangspec.github.io/releases/tag/v1.0.0) · [Source](https://github.com/carloshuangspec/carloshuangspec.github.io)
 
 ### [ATELIER · Hand off a shot](https://carloshuangspec.github.io/#studio)
 
 Can a second editor pick up a shot without asking which image or settings you used? Choose a synthetic portrait, adjust its expression, then export a camera move and a reusable JSON recipe. [Try a sample recipe or contribute](https://github.com/carloshuangspec/carloshuangspec.github.io#studio).
 
-### [WeChat Daily · Prevent duplicate sends](https://carloshuangspec.github.io/#delivery)
+### [WeChat Daily · Preview a brief](https://carloshuangspec.github.io/#delivery)
 
-Two triggers race for one delivery slot. A date-based Git tag selects one run. If only one request succeeds, the workflow stops for review before a retry can duplicate it.
+Draft a template message offline and export JSON. The [Python sender](https://github.com/carloshuangspec/carloshuangspec.github.io#wechat) defaults to a dry run and records each submission before sending to prevent accidental retries.
 
-### More interactive demos
-
-[Review a burst and export Lightroom XMP](https://carloshuangspec.github.io/#burst) · [Check source resolution](https://carloshuangspec.github.io/#source) · [Replay a network failover](https://carloshuangspec.github.io/#routes)
+[Check source resolution](https://carloshuangspec.github.io/#source) · [Check a service endpoint](https://carloshuangspec.github.io/#routes)
