@@ -4,9 +4,9 @@ I build tools for photographers and video editors.
 
 ### [Framepick · 连拍选片](https://carloshuangspec.github.io/#burst)
 
-Drop in a burst, compare sharpness and exposure, and find similar frames. Pick the keepers and export Lightroom ratings or a ZIP of the originals. The whole workflow runs locally, even offline.
+I built a native Swift app to pick keepers before opening Lightroom. Drop a folder onto Framepick, compare similar frames with the arrow keys and export five-star XMP sidecars. It works offline from the first launch.
 
-**[打开应用 · Open app](https://carloshuangspec.github.io/)** · [离线版 · Download](https://github.com/carloshuangspec/carloshuangspec.github.io/releases/tag/v1.0.0) · [Source](https://github.com/carloshuangspec/carloshuangspec.github.io)
+**[Download for Mac](https://carloshuangspec.github.io/mac/)** · [20s demo](https://carloshuangspec.github.io/Framepick-demo.mp4) · [Web app](https://carloshuangspec.github.io/) · [Swift source](https://github.com/carloshuangspec/carloshuangspec.github.io/tree/main/macOS)
 
 ### [ATELIER · Hand off a shot](https://carloshuangspec.github.io/#studio)
 
