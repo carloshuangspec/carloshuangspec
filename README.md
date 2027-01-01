@@ -1,19 +1,15 @@
 # Carlos
 
-I build tools for photographers and video editors.
+I study electrical engineering. I like taking photos, and I spend more time than I'd like sorting them.
 
 ### [Framepick · 连拍选片](https://carloshuangspec.github.io/#burst)
 
-I built a native Swift app to pick keepers before opening Lightroom. Drop a folder onto Framepick, compare similar frames with the arrow keys and export five-star XMP sidecars. It works offline from the first launch.
+After a burst, I keep zooming in to check which shots are in focus. I made Framepick to put a sharper frame next to the ones I want to check. You can try it in a browser with three synthetic photos, or use the Swift app on a Mac.
 
-**[Download for Mac](https://carloshuangspec.github.io/mac/)** · [20s demo](https://carloshuangspec.github.io/Framepick-demo.mp4) · [Web app](https://carloshuangspec.github.io/) · [Swift source](https://github.com/carloshuangspec/carloshuangspec.github.io/tree/main/macOS)
+[Mac app](https://carloshuangspec.github.io/mac/) · [Swift source](https://github.com/carloshuangspec/carloshuangspec.github.io/tree/main/macOS)
 
-### [ATELIER · Hand off a shot](https://carloshuangspec.github.io/#studio)
+### [WeChat Daily · 微信每日推送](https://carloshuangspec.github.io/#delivery)
 
-Can a second editor pick up a shot without asking which image or settings you used? Choose a synthetic portrait, adjust its expression, then export a camera move and a reusable JSON recipe. [Try a sample recipe or contribute](https://github.com/carloshuangspec/carloshuangspec.github.io#studio).
+I wanted a morning note to go out once, even when two timers fired together. The demo lets you edit a sample note and see what happens if only one of two deliveries succeeds.
 
-### [WeChat Daily · Preview a brief](https://carloshuangspec.github.io/#delivery)
-
-Draft a template message offline and export JSON. The [Python sender](https://github.com/carloshuangspec/carloshuangspec.github.io#wechat) defaults to a dry run and records each submission before sending to prevent accidental retries.
-
-[Check source resolution](https://carloshuangspec.github.io/#source) · [Check a service endpoint](https://carloshuangspec.github.io/#routes)
+[How it works](https://github.com/carloshuangspec/carloshuangspec.github.io#wechat) · [Python sender](https://github.com/carloshuangspec/carloshuangspec.github.io/blob/main/send_brief.py)
